@@ -1,0 +1,6 @@
+{
+  "name": "Smart Expense Pro",
+  "description": "Personal and business financial management app with offline-first ledger, cloud sync, multi-staff access, budgets, recurring entries, analytics, PDF/CSV/Excel exports, WhatsApp/email sharing, and printing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
